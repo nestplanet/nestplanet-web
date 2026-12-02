@@ -18,6 +18,11 @@ allyeodo/driver/support.html 알려도 운전면허 고객센터
 allyeodo/driver-global/support.html 알려도 운전면허 외국어판 고객센터 (?lang=en|zh|vi)
 allyeodo/privacy.html       알려도 시리즈 공통 개인정보처리방침
 allyeodo/privacy-en.html    〃 영어 전문 번역 (스토어·AdMob GDPR 등록용)
+naedonnaettok/index.html    내돈내똑 허브 (네 문서로 가는 링크)
+naedonnaettok/support.html  내돈내똑 고객센터
+naedonnaettok/privacy.html  내돈내똑 개인정보처리방침
+naedonnaettok/terms.html    내돈내똑 이용약관
+naedonnaettok/delete-account.html 내돈내똑 계정 삭제 요청 (Play 필수)
 ```
 
 `doran/index.html`은 소개 페이지가 아니라 **허브**입니다. 만드는 이유는 셋입니다 —
@@ -61,6 +66,14 @@ Vercel에 리포를 연결하면 자동 배포됩니다. Framework Preset은 **O
 - `https://nestplanet.app/allyeodo/driver/support.html` (운전면허)
 - `https://nestplanet.app/allyeodo/driver-global/support.html?lang=en|zh|vi` (운전면허 외국어판)
 - `https://nestplanet.app/allyeodo/privacy-en.html` (운전면허 외국어판 스토어·AdMob GDPR 방침 URL)
+- `https://nestplanet.app/naedonnaettok/privacy.html`
+- `https://nestplanet.app/naedonnaettok/terms.html`
+- `https://nestplanet.app/naedonnaettok/delete-account.html`
+- `https://nestplanet.app/naedonnaettok/support.html`
+
+> ⚠️ 내돈내똑 앱은 2026-12-02 기준 임시 주소(`https://nestplanet.app/terms`,
+> `https://nestplanet.app/privacy`, 둘 다 404)를 엽니다. 앱의
+> `lib/core/links/external_links.dart`를 위 주소로 바꿔야 합니다.
 
 Play Console 앱 콘텐츠와 App Store Connect에 위 주소를 등록합니다.
 앱 안의 "이용약관"·"개인정보처리방침" 행도 이 주소로 연결합니다.
