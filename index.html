@@ -5,145 +5,191 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>네스트플래닛</title>
 <meta name="description" content="네스트플래닛은 도란과 알려도, Pickle, 내돈내똑을 만듭니다. 멀리 있는 두 사람을 잇는 앱, 시험을 준비하는 사람을 위한 앱, 여행 가계부, 그리고 잔업수당 계산 앱.">
-<link rel="stylesheet" href="style.css">
-<style>
-  .hero { padding: 1rem 0 0; }
-  .hero h1 { font-size: 2rem; margin-bottom: 1rem; }
-  .lede { font-size: 1.0625rem; color: var(--ink-soft); max-width: 32rem; }
-  .product {
-    border-top: 1px solid var(--rule);
-    margin-top: 3rem;
-    padding-top: 2rem;
-  }
-  .product h2 { margin-top: 0; }
-  .links { display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: 0.9375rem; margin-top: 0.5rem; }
-  .product-head {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    margin-bottom: 0.875rem;
-  }
-  .product-head h2 { margin-bottom: 0; }
-  .app-icon {
-    width: 48px;
-    height: 48px;
-    border-radius: 10px;
-    border: 1px solid var(--rule);
-    flex-shrink: 0;
-    display: block;
-  }
-  .stores { margin-top: 0.75rem; }
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<div class="wrap">
 
-  <div class="hero">
-    <p class="eyebrow">Nest Planet</p>
-    <h1>네스트플래닛</h1>
-    <p class="lede">멀리 있는 두 사람이 매일을 나눌 수 있도록, 언어와 거리를 좁히는 앱을 만듭니다.</p>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-logo" href="/"><img src="/assets/logo.svg" alt="NestPlanet" width="170" height="44"></a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/#apps">앱</a>
+      <a href="/about/">회사 소개</a>
+      <a href="/support/">고객센터</a>
+    </nav>
+    <details class="site-menu">
+      <summary aria-label="메뉴"><span class="site-menu__icon" aria-hidden="true"></span></summary>
+      <nav class="site-menu__panel" aria-label="주요 메뉴">
+        <a href="/#apps">앱</a>
+        <a href="/about/">회사 소개</a>
+        <a href="/support/">고객센터</a>
+      </nav>
+    </details>
   </div>
+</header>
 
-  <section class="product">
-    <div class="product-head">
-      <img class="app-icon" src="/doran/icon.png" alt="" width="48" height="48">
-      <h2>도란 (Doran)</h2>
-    </div>
-    <p>서로 다른 나라에 사는 커플을 위한 메신저입니다. 상대의 메시지를 내 언어로 번역해 주고, 두 나라의 기념일을 함께 챙기고, 서로의 말을 배울 수 있게 돕습니다.</p>
-    <div class="links">
-      <a href="/doran/">도란 안내</a>
-      <a href="/doran/support.html">고객센터</a>
-      <a href="/doran/privacy.html">개인정보처리방침</a>
-      <a href="/doran/terms.html">이용약관</a>
-      <a href="/doran/delete-account.html">계정 삭제 요청</a>
-    </div>
-    <!-- 스토어 출시 후 아래 줄의 주석을 풀고 링크를 채운다. 2026-08-30 기준 도란은
-         Play·App Store 어느 쪽에도 등재돼 있지 않다(com.nestplanet.doran 조회 결과 없음).
-    <div class="links stores">
-      <a href="https://play.google.com/store/apps/details?id=com.nestplanet.doran">Google Play</a>
-      <a href="">App Store</a>
-    </div>
-    -->
-  </section>
+<main>
 
-  <section class="product">
-    <div class="product-head">
-      <img class="app-icon" src="/allyeodo/icon.png" alt="" width="48" height="48">
-      <h2>알려도 (Allyeodo)</h2>
+  <section class="hero">
+    <!-- 고리를 따라 앱 아이콘이 돕니다. 장식이라 보조 기술에는 숨깁니다.
+         각도와 속도는 style.css "7. 홈"의 .orbit__item--* 와 orbit-spin 에 있습니다. -->
+    <div class="orbit" aria-hidden="true">
+      <span class="orbit__ring orbit__ring--outer"></span>
+      <span class="orbit__ring orbit__ring--inner"></span>
+      <div class="orbit__track">
+        <span class="orbit__item orbit__item--doran"><img src="/doran/icon.png" alt="" width="84" height="84"></span>
+        <span class="orbit__item orbit__item--allyeodo"><img src="/allyeodo/icon.png" alt="" width="84" height="84"></span>
+        <span class="orbit__item orbit__item--pickle"><img src="/pickle/icon.png" alt="" width="84" height="84"></span>
+        <span class="orbit__item orbit__item--naedonnaettok"><img src="/naedonnaettok/icon.png" alt="" width="84" height="84"></span>
+        <span class="orbit__item orbit__item--driver-global"><img src="/allyeodo/driver-global/icon.png" alt="" width="84" height="84"></span>
+        <span class="orbit__item orbit__item--planet"><span class="orbit__planet"></span></span>
+      </div>
+      <img class="orbit__logo" src="/assets/logo-symbol.svg" alt="" width="132" height="132">
     </div>
-    <p>시험을 준비하는 사람을 위한 문제 학습 앱 시리즈입니다. 한국사능력검정시험과 운전면허 학과시험을 다룹니다. 회원가입 없이 바로 풀 수 있고, 학습 기록은 기기 안에만 남습니다.</p>
-    <div class="links">
-      <a href="/allyeodo/">알려도 안내</a>
-      <a href="/allyeodo/support.html">고객센터 (한국사)</a>
-      <a href="/allyeodo/driver/support.html">고객센터 (운전면허)</a>
-      <a href="/allyeodo/driver-global/support.html">고객센터 (운전면허 외국어판)</a>
-      <a href="/allyeodo/privacy.html">개인정보처리방침</a>
-    </div>
-    <!-- 스토어 출시 후 아래 줄의 주석을 풀고 링크를 채운다. 2026-08-30 기준 알려도는
-         Play·App Store 어느 쪽에도 등재돼 있지 않다. 시리즈라 앱마다 링크가 따로 생기므로
-         출시 시점에 카드를 앱별로 나눌지 함께 판단한다.
-    <div class="links stores">
-      <a href="">한국사 · Google Play</a>
-      <a href="">한국사 · App Store</a>
-      <a href="https://play.google.com/store/apps/details?id=com.nestplanet.allyeodo.driver">운전면허 · Google Play</a>
-      <a href="">운전면허 · App Store</a>
-      <a href="">운전면허 외국어판 · Google Play</a>
-      <a href="">운전면허 외국어판 · App Store</a>
-    </div>
-    -->
-  </section>
-
-  <section class="product">
-    <div class="product-head">
-      <img class="app-icon" src="/pickle/icon.png" alt="" width="48" height="48">
-      <h2>Pickle</h2>
-    </div>
-    <p>해외여행에서 쓴 돈을 통화별로 기록하는 여행 가계부입니다. 영수증을 찍으면 금액을 자동으로 읽어 넣고, 그날의 환율로 환산해 주며, 함께 간 사람들과의 정산까지 한 곳에서 끝냅니다.</p>
-    <div class="links">
-      <a href="/pickle/">Pickle 안내</a>
-      <a href="/pickle/support.html">고객센터</a>
-      <a href="/pickle/privacy.html">개인정보처리방침</a>
-      <a href="/pickle/delete-account.html">계정 삭제 요청</a>
-    </div>
-    <div class="links stores">
-      <a href="https://play.google.com/store/apps/details?id=com.nestplanet.pickle">Google Play</a>
-      <a href="https://apps.apple.com/app/id6776942520">App Store</a>
+    <div class="hero__content">
+      <p class="hero__eyebrow">NEST PLANET</p>
+      <h1>필요한 앱을<br>즐겁고 편하게</h1>
+      <p class="hero__lede">네스트플래닛은 떠오른 아이디어를 직접 앱으로 만듭니다.<br class="br-desktop"> 커플 메신저부터 시험 공부, 여행 가계부, 잔업수당 계산까지.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#apps">우리 앱 보기</a>
+        <a class="btn btn--secondary" href="/support/">문의하기</a>
+      </div>
     </div>
   </section>
 
-  <section class="product">
-    <div class="product-head">
-      <img class="app-icon" src="/naedonnaettok/icon.png" alt="" width="48" height="48">
-      <h2>내돈내똑</h2>
+  <section class="band band--surface" id="apps">
+    <div class="container">
+      <h2 class="section-title">우리가 만드는 앱</h2>
+      <p class="section-sub">모두 직접 기획하고 만들고 운영합니다.</p>
+
+      <!-- 스토어 링크는 각 앱 안내 페이지(/doran/, /allyeodo/, /pickle/, /naedonnaettok/)에 둡니다. -->
+      <div class="bento">
+
+        <a class="bento-card bento-card--wide bento-card--doran" href="/doran/">
+          <div class="bento-card__text">
+            <div class="bento-card__icons">
+              <img class="app-icon" src="/doran/icon.png" alt="" width="60" height="60">
+            </div>
+            <div class="bento-card__copy">
+              <p class="bento-card__eyebrow">커플 메신저</p>
+              <h3>도란</h3>
+              <p class="bento-card__desc">상대의 메시지를 내 언어로 번역하고, 두 나라의 기념일을 함께 챙기고, 서로의 말을 배웁니다.</p>
+              <span class="pill">자세히 보기 →</span>
+            </div>
+          </div>
+          <div class="bento-card__art" aria-hidden="true">
+            <span class="bento-card__blob"></span>
+            <span class="phone"><img class="app-icon" src="/doran/icon.png" alt="" width="88" height="88">도란</span>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--allyeodo" href="/allyeodo/">
+          <div class="bento-card__text">
+            <div class="bento-card__icons">
+              <img class="app-icon" src="/allyeodo/icon.png" alt="" width="60" height="60">
+              <img class="app-icon" src="/allyeodo/driver/icon.svg" alt="" width="60" height="60">
+              <img class="app-icon" src="/allyeodo/driver-global/icon.png" alt="" width="60" height="60">
+            </div>
+            <div class="bento-card__copy">
+              <p class="bento-card__eyebrow">시험 문제 학습</p>
+              <h3>알려도</h3>
+              <p class="bento-card__desc">한국사·운전면허 문제를 가입 없이 바로.</p>
+              <span class="pill">자세히 보기 →</span>
+            </div>
+          </div>
+          <div class="bento-card__art" aria-hidden="true">
+            <span class="bento-card__blob"></span>
+            <span class="phone"><img class="app-icon" src="/allyeodo/icon.png" alt="" width="64" height="64">알려도 한국사</span>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--pickle" href="/pickle/">
+          <div class="bento-card__text">
+            <div class="bento-card__icons">
+              <img class="app-icon" src="/pickle/icon.png" alt="" width="60" height="60">
+            </div>
+            <div class="bento-card__copy">
+              <p class="bento-card__eyebrow">여행 가계부</p>
+              <h3>Pickle</h3>
+              <p class="bento-card__desc">통화별 기록, 영수증 인식, 정산까지.</p>
+              <span class="pill">자세히 보기 →</span>
+            </div>
+          </div>
+          <div class="bento-card__art" aria-hidden="true">
+            <span class="bento-card__blob"></span>
+            <span class="phone"><img class="app-icon" src="/pickle/icon.png" alt="" width="64" height="64">Pickle</span>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--wide bento-card--naedonnaettok" href="/naedonnaettok/">
+          <div class="bento-card__text">
+            <div class="bento-card__icons">
+              <img class="app-icon" src="/naedonnaettok/icon.png" alt="" width="60" height="60">
+            </div>
+            <div class="bento-card__copy">
+              <p class="bento-card__eyebrow">잔업수당 계산</p>
+              <h3>내돈내똑</h3>
+              <p class="bento-card__desc">잔업을 기록하고 수당을 미리 계산합니다. 교대 근무표도 넣을 수 있고, 가입 없이 바로 시작합니다.</p>
+              <span class="pill">자세히 보기 →</span>
+            </div>
+          </div>
+          <div class="bento-card__art" aria-hidden="true">
+            <span class="bento-card__blob"></span>
+            <span class="phone"><img class="app-icon" src="/naedonnaettok/icon.png" alt="" width="88" height="88">내돈내똑</span>
+          </div>
+        </a>
+
+      </div>
     </div>
-    <p>잔업을 기록하고 잔업수당을 미리 계산해 보는 앱입니다. 교대 근무자는 근무표도 넣을 수 있고, 가입 없이 바로 시작할 수 있습니다.</p>
-    <div class="links">
-      <a href="/naedonnaettok/">내돈내똑 안내</a>
-      <a href="/naedonnaettok/support.html">고객센터</a>
-      <a href="/naedonnaettok/privacy.html">개인정보처리방침</a>
-      <a href="/naedonnaettok/terms.html">이용약관</a>
-      <a href="/naedonnaettok/delete-account.html">계정 삭제 요청</a>
-    </div>
-    <!-- 스토어 출시 후 아래 줄의 주석을 풀고 링크를 채운다. 2026-12-02 기준 내돈내똑은
-         Play·App Store 어느 쪽에도 등재돼 있지 않다.
-    <div class="links stores">
-      <a href="">Google Play</a>
-      <a href="">App Store</a>
-    </div>
-    -->
   </section>
 
-  <footer class="doc">
-    <dl>
-      <dt>상호</dt><dd>네스트플래닛</dd>
-      <dt>대표</dt><dd>장유진</dd>
-      <dt>사업자등록번호</dt><dd>165-67-00635</dd>
-      <dt>통신판매업신고</dt><dd>제2026-부산진-0708호</dd>
-      <dt>주소</dt><dd>부산광역시 부산진구 동평로 162, 1동 108호 (부암동, 서면 동일파크스위트 3차)</dd>
-      <dt>문의</dt><dd><a href="mailto:nestplanet.official@gmail.com">nestplanet.official@gmail.com</a></dd>
-    </dl>
-  </footer>
+  <section class="band values">
+    <div class="container">
+      <h2 class="section-title">작게 만들고, <br class="br-mobile">오래 돌봅니다</h2>
+      <div class="values__grid">
+        <div class="value">
+          <h3>필요한 것만 묻습니다</h3>
+          <p>앱마다 꼭 필요한 정보만 받고, 무엇을 왜 받는지 방침에 그대로 적어 둡니다.</p>
+        </div>
+        <div class="value">
+          <h3>문의에는 꼭 답합니다</h3>
+          <p>문의는 이메일로 받고, 영업일 기준 2~3일 안에 회신합니다.</p>
+        </div>
+        <div class="value">
+          <h3>쓰는 사람 곁에서 고칩니다</h3>
+          <p>신고와 문의로 들어온 불편을 다음 업데이트에 반영합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-</div>
+  <section class="support-band">
+    <div class="container support-band__inner">
+      <div>
+        <h2>도움이 필요하신가요?</h2>
+        <p>앱별 고객센터, 개인정보처리방침, 이용약관을 한곳에서 찾을 수 있습니다.</p>
+      </div>
+      <div class="support-band__links">
+        <a class="btn btn--secondary" href="/doran/support.html">도란 고객센터</a>
+        <a class="btn btn--secondary" href="/support/">알려도 고객센터</a>
+        <a class="btn btn--secondary" href="/pickle/support.html">Pickle 고객센터</a>
+        <a class="btn btn--secondary" href="/naedonnaettok/support.html">내돈내똑 고객센터</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="doc">
+  <dl>
+    <dt>상호</dt><dd>네스트플래닛</dd>
+    <dt>대표</dt><dd>장유진</dd>
+    <dt>사업자등록번호</dt><dd>165-67-00635</dd>
+    <dt>통신판매업신고</dt><dd>제2026-부산진-0708호</dd>
+    <dt>주소</dt><dd>부산광역시 부산진구 동평로 162, 1동 108호 (부암동, 서면 동일파크스위트 3차)</dd>
+    <dt>문의</dt><dd><a href="mailto:nestplanet.official@gmail.com">nestplanet.official@gmail.com</a></dd>
+  </dl>
+</footer>
+
 </body>
 </html>

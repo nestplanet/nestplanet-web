@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- 알려도 운전면허(한국어판) 임시 아이콘. 실제 앱 아이콘 파일을 받으면 icon.png 로 바꾸고 이 파일을 지웁니다. -->
+  <rect width="128" height="128" fill="#1E8E5A"/>
+  <g fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <text x="20" y="46" font-size="14" font-weight="500">알려도</text>
+    <rect x="20" y="52" width="39" height="1.5"/>
+    <text x="19" y="91" font-size="23" font-weight="700">운전면허</text>
+  </g>
+</svg>
