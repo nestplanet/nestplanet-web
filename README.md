@@ -5,8 +5,11 @@
 ## 구조
 
 ```
-index.html                  회사 소개
-style.css                   공통 스타일
+index.html                  홈 (앱 소개, 고리를 따라 도는 앱 아이콘)
+about/index.html            회사 소개
+support/index.html          고객센터 모음 (앱별 고객센터·방침·약관으로 가는 링크)
+style.css                   공통 스타일 (색·크기 토큰, 헤더·푸터, 모든 페이지의 부품)
+assets/                     로고 SVG (logo.svg 헤더, logo-symbol.svg 심볼, wordmark-white.svg 푸터)
 doran/index.html            도란 허브 (네 문서로 가는 링크)
 doran/support.html          도란 고객센터 (Apple 1.2 · ASC Support URL)
 doran/privacy.html          도란 개인정보처리방침
@@ -30,6 +33,26 @@ ASC Support URL을 `/doran/`으로 넣을 가능성, 사람이 URL 끝을 잘라
 그리고 파일 하나 값이라서. 마케팅 페이지가 필요해지면 같은 자리에 살을 붙입니다.
 
 정적 HTML입니다. 빌드 과정이 없습니다.
+
+### 화면 틀 (2026-12 새단장)
+
+- **색·크기는 `style.css` 맨 위 토큰만 씁니다.** 이름은 Figma 디자인 시스템 변수와 짝입니다
+  (`color/bg/page` → `--color-bg-page`, 앱 색은 `--app-*`).
+- **헤더**는 모든 페이지 `<body>` 바로 아래의 `<header class="site-header">` 블록입니다.
+  공통 include가 없으니 메뉴를 바꾸면 **모든 HTML에서 같이** 고칩니다. 영어 문서
+  (`allyeodo/privacy-en.html`, `allyeodo/driver-global/support.html`)는 메뉴 글자만 영어입니다.
+- **푸터**는 예전 그대로 `<footer class="doc"><dl>…</dl></footer>`입니다. 워드마크와 저작권 줄,
+  가운뎃점은 `style.css`가 붙입니다. 사업자 정보를 바꿀 때는 전 페이지의 `<dl>`을 고칩니다.
+- **고객센터 상세**는 `<section id="contact|faq|docs">` + 질문마다 `<details class="faq">`,
+  오른쪽 `<aside class="doc-aside">`(목차·메일 버튼) 구조입니다. 질문을 더할 때는 옆 질문의
+  `<details>` 블록을 복사합니다. 언어가 여럿인 페이지는 id 앞에 `en-`·`ko-` 같은 접두어가 붙습니다.
+- **홈의 고리 애니메이션**은 CSS만 씁니다(`.orbit`, `@keyframes orbit-spin`). 아이콘 각도는
+  `.orbit__item--*`의 `--a`, 속도는 `90s`입니다. `prefers-reduced-motion`이면 멈춥니다.
+- 홈 카드의 휴대폰은 스크린샷을 받기 전까지 앱 아이콘만 띄운 자리입니다(`.phone`).
+  스크린샷을 넣을 때는 `<앱>/screens/01.png`(세로 화면, 폭 600px 안팎)에 두고, `index.html`의
+  해당 `<span class="phone">…</span>`을 `<span class="phone phone--shot"><img src="/<앱>/screens/01.png" alt=""></span>`로 바꿉니다.
+- `allyeodo/driver/icon.svg`는 **임시 아이콘**입니다. 실제 앱 아이콘을 받으면 바꿉니다.
+- 새 파일도 `allyeodo/` 규칙과 같이 **루트 기준 절대 경로**(`/style.css`, `/assets/logo.svg`)를 씁니다.
 
 ## 배포
 

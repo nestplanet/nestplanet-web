@@ -7,25 +7,6 @@
 <meta name="description" content="알려도(Allyeodo)는 시험을 준비하는 사람을 위한 문제 학습 앱 시리즈입니다. 고객센터와 개인정보처리방침.">
 <link rel="stylesheet" href="/style.css">
 <style>
-  .nav { list-style: none; padding: 0; margin: 0; }
-  .nav li {
-    border-bottom: 1px solid var(--rule);
-    margin: 0;
-  }
-  .nav li:first-child { border-top: 1px solid var(--rule); }
-  .nav a {
-    display: block;
-    padding: 1rem 0;
-    text-decoration: none;
-    font-weight: 600;
-  }
-  .nav .sub {
-    display: block;
-    font-weight: 400;
-    font-size: 0.875rem;
-    color: var(--ink-soft);
-    margin-top: 0.125rem;
-  }
   .app-card {
     border: 1px solid var(--rule);
     border-radius: 12px;
@@ -50,7 +31,28 @@
 </style>
 </head>
 <body>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-logo" href="/"><img src="/assets/logo.svg" alt="NestPlanet" width="170" height="44"></a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/#apps">앱</a>
+      <a href="/about/">회사 소개</a>
+      <a href="/support/">고객센터</a>
+    </nav>
+    <details class="site-menu">
+      <summary aria-label="메뉴"><span class="site-menu__icon" aria-hidden="true"></span></summary>
+      <nav class="site-menu__panel" aria-label="주요 메뉴">
+        <a href="/#apps">앱</a>
+        <a href="/about/">회사 소개</a>
+        <a href="/support/">고객센터</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
 <div class="wrap">
+<main>
 
 <header class="doc">
   <p class="eyebrow"><a href="/">네스트플래닛</a></p>
@@ -108,6 +110,8 @@
   <li>알려도 — 운전면허 · <a href="https://play.google.com/store/apps/details?id=com.nestplanet.allyeodo.driver">Google Play</a> · <a href="">App Store</a></li>
 </ul>
 -->
+
+</main>
 
 <footer class="doc">
   <dl>
