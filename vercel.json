@@ -1,5 +1,7 @@
 {
   "rewrites": [
-    { "source": "/allyeodo/hangugsa/support.html", "destination": "/allyeodo/support.html" }
+    { "source": "/allyeodo/hangugsa/support.html", "destination": "/allyeodo/support.html" },
+    { "source": "/pipkin/privacy", "destination": "/pipkin/privacy.html" },
+    { "source": "/pipkin/support", "destination": "/pipkin/support.html" }
   ]
 }

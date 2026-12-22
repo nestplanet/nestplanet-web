@@ -26,6 +26,9 @@ naedonnaettok/support.html  내돈내똑 고객센터
 naedonnaettok/privacy.html  내돈내똑 개인정보처리방침
 naedonnaettok/terms.html    내돈내똑 이용약관
 naedonnaettok/delete-account.html 내돈내똑 계정 삭제 요청 (Play 필수)
+pipkin/index.html           Pipkin 허브 (영어, 두 문서로 가는 링크)
+pipkin/support.html         Pipkin 고객센터 (영어, 주소는 /pipkin/support)
+pipkin/privacy.html         Pipkin 개인정보 처리방침 (영어, 주소는 /pipkin/privacy)
 ```
 
 `doran/index.html`은 소개 페이지가 아니라 **허브**입니다. 만드는 이유는 셋입니다 —
@@ -68,6 +71,8 @@ Vercel에 리포를 연결하면 자동 배포됩니다. Framework Preset은 **O
 > | source | destination | 이유 |
 > |---|---|---|
 > | `/allyeodo/hangugsa/support.html` | `/allyeodo/support.html` | 앱별 경로 규칙상 한국사 고객센터의 자리. 기존 경로는 스토어 등록 URL이라 옮기지 않고, 새 경로가 같은 내용을 200으로 보여 준다(리다이렉트 아님) |
+> | `/pipkin/privacy` | `/pipkin/privacy.html` | Pipkin 앱 설정 화면과 스토어에 `.html` 없는 주소로 등록했다. 200으로 보여 준다 |
+> | `/pipkin/support` | `/pipkin/support.html` | 〃 |
 >
 > ⚠️ **rewrite는 URL 깊이를 바꾸므로 `allyeodo/` 아래 HTML의 `href`·`src`는 전부 루트 기준
 > 절대 경로(`/style.css`, `/allyeodo/privacy.html`)로 씁니다.** 상대 경로(`../style.css`)는
